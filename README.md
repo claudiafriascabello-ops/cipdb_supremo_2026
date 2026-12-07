@@ -3,7 +3,7 @@
 ## Informes del proyecto
 
 [Tabla](tabla_resumen.md)
-
+[Gráficos](graficos_finales.md)
 
 Copyright 2026 Claudia Frías Cabello
 
