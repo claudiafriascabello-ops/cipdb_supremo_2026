@@ -1,0 +1,42 @@
+---
+title: "graficos_finales"
+author: "Claudia Frías Cabello"
+date: "2026-12-07"
+output: 
+  github_document:
+    html_preview: FALSE
+  
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Parte 2: Representación gráfica de los resultados.
+
+
+```{r read, echo=FALSE}
+
+dientes <- read.csv("dientes.csv")
+
+```
+
+```{r modifico, echo=FALSE}
+library(dplyr)
+dientes <- dientes |> 
+  mutate(dose = as.factor(ifelse(dose == 0.5, "Baja", "Alta")))
+
+```
+
+```{r grafico, echo=FALSE, include=TRUE}
+
+library(ggplot2)
+
+dientes |> 
+  ggplot(aes(x = dose, y = len, colour = supp ))+
+  geom_jitter(show.legend = F, width = 0.4, alpha = 0.3)+
+  geom_boxplot(show.legend = F)+
+  labs( x = "", y = "mm")
+
+```
+
