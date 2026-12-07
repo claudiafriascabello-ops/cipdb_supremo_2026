@@ -1,5 +1,10 @@
 # cipdb_supremo_2026
 
+## Informes del proyecto
+
+[Tabla](tabla_resumen.md)
+
+
 Copyright 2026 Claudia Frías Cabello
 
    Licensed under the Apache License, Version 2.0 (the "License");
