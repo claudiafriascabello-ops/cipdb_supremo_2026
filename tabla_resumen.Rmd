@@ -1,0 +1,40 @@
+---
+title: "tabla_resumen.Rmd"
+author: "Claudia Frías Cabello"
+date: "2026-12-07"
+output: 
+  github_document:
+    html_preview: FALSE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Parte 1: Resumen estadístico del experimento.
+
+```{r read, echo=FALSE}
+
+dientes <- read.csv("dientes.csv")
+
+```
+
+```{r librerías, echo=FALSE, include=FALSE}
+
+library(dplyr)
+library(ggplot2)
+
+```
+
+```{r tabla, echo=FALSE, include=TRUE}
+
+dientes |> 
+  group_by(supp) |> 
+  summarise(promedio_len = mean(len))
+
+dientes |> 
+  group_by(dose) |> 
+  summarise(promedio_len = mean(len))
+
+```
+
